@@ -1,15 +1,3 @@
-<p align="center">
-  <img src="./assets/header-banner.svg" alt="kenneth.dev" width="720" />
-</p>
-
-<p align="center">
-  <a href="https://kenneth-portfolio-beige.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-28134D?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio" /></a>
-  <a href="https://github.com/millareskenneth?tab=followers"><img src="https://img.shields.io/badge/Followers-46-28134D?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=1A0B33" alt="Followers" /></a>
-  <a href="https://kenneth-portfolio-beige.vercel.app/#contact"><img src="https://img.shields.io/badge/Contact-28134D?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Contact" /></a>
-</p>
-
----
-
 ## About
 
 | | |
